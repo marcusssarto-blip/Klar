@@ -1,0 +1,56 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+secrets.toml
+
+# Banco de dados, arquivos SQLite e backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+database/*.db
+database/*.sqlite*
+*backup*
+*Backup*
+
+# Dados financeiros e arquivos locais
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.ofx
+*.qif
+*.pdf
+
+# Logs e temporários
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
